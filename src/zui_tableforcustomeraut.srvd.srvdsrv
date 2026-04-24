@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_TableForCustomerAut_S'
+define service ZUI_TABLEFORCUSTOMERAUT {
+  expose ZI_TABLEFORCUSTOMERAUT_S as TableForCustomerAll;
+  expose ZI_TABLEFORCUSTOMERAUT as TableForCustomerAut;
+}
